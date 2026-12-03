@@ -1,0 +1,6 @@
+/* AgroWiki — phone images. Put at the END of the <style> block (after the existing media queries). */
+@media (max-width:600px){
+  #templatemo_header{background:#352d28 url(/img/templatemo_header_bg_m.jpg) no-repeat center top;background-size:100% 130px}
+  #templatemo_top_panel{background:#2b1409 url(/img/templatemo_wood_tile_m.jpg) repeat}
+  #templatemo_banner{background:url(/img/templatemo_banner_bg_m.jpg) no-repeat center top;background-size:100% 100%}
+}
